@@ -460,6 +460,7 @@ We collect existing papers on radiology report generation that have been publish
 - Diagnostic Loss: Asymmetric Supervision for Radiology Report Generation [[paper](https://arxiv.org/pdf/2610.30980)][[code](https://github.com/gmum/DLoss)]
 - TransXplainRRG: A Radiologist-Evaluated LVLM for Chest Radiograph Report Generation [[paper](https://arxiv.org/pdf/2611.16393)]
 - Grounding Radiology Reports in 3D Chest CT: Results of the ReXGrounding Challenge [[paper](https://arxiv.org/pdf/2611.23862)]
+- Decompose and Describe: Narrowing the Diagnosis-to-Report Gap in 3D CT Report Generation [[paper](https://arxiv.org/pdf/2611.30458)]
 
  
 ---
