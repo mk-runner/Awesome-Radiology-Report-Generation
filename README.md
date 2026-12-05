@@ -465,6 +465,7 @@ We collect existing papers on radiology report generation that have been publish
 - CLASP: Deciding Structure and Claims Before Decoding for Whole-Slide Pathology Report Generation [[paper](https://arxiv.org/pdf/2611.28576)]
 - NV-Reason-CT: 3D Visual Language Model for CT Analysis [[paper](https://arxiv.org/pdf/2609.27511)][[code](https://github.com/NVIDIA-Medtech/NV-Reason-CT)]
 - Sage-Med: Scaling Medical Multimodal Intelligence [[homepage](https://sage-med-preview.github.io/)]
+- Radiological Report Generation as Grounded Set Prediction [[paper](https://arxiv.org/pdf/2611.40339)]
 
  
 ---
