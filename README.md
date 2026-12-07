@@ -467,6 +467,7 @@ We collect existing papers on radiology report generation that have been publish
 - NV-Reason-CT: 3D Visual Language Model for CT Analysis [[paper](https://arxiv.org/pdf/2609.27511)][[code](https://github.com/NVIDIA-Medtech/NV-Reason-CT)]
 - Sage-Med: Scaling Medical Multimodal Intelligence [[homepage](https://sage-med-preview.github.io/)]
 - Radiological Report Generation as Grounded Set Prediction [[paper](https://arxiv.org/pdf/2611.40339)]
+- Qure-VL: Long-Tail Automated Radiology Report Generation [[paper](https://arxiv.org/pdf/2612.04873)]
 
  
 ---
