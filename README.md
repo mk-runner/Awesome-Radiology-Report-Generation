@@ -311,6 +311,9 @@ We collect existing papers on radiology report generation that have been publish
 **IEEE Internet of Things Journal'26**
 - Category-Guided Vision-Language Model for IoMT-Enabled Medical Report Generation under Heterogeneous Imaging Data [[paper](https://ieeexplore.ieee.org/abstract/document/11550053)]
 
+**TBE'26**
+- Multi-view Asymmetric Self-Distillation: Bridging Spatial Context and Semantic Coherence for Chest Radiology Vision-Language Understanding [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11821415)]
+
 **PR'26**
 - R3-Gen: Enhancing medical report generation with reasoning-reinforced fine-tuning [[paper](https://www.sciencedirect.com/science/article/abs/pii/S0031320326020753)]
 
