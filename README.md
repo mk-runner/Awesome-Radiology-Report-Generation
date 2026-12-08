@@ -472,6 +472,7 @@ We collect existing papers on radiology report generation that have been publish
 - Sage-Med: Scaling Medical Multimodal Intelligence [[homepage](https://sage-med-preview.github.io/)]
 - Radiological Report Generation as Grounded Set Prediction [[paper](https://arxiv.org/pdf/2611.40339)]
 - Qure-VL: Long-Tail Automated Radiology Report Generation [[paper](https://arxiv.org/pdf/2612.04873)]
+- choRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation [[paper](https://arxiv.org/pdf/2612.04843)][[code](https://github.com/Glourier/EchoRG)]
 
  
 ---
