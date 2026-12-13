@@ -475,6 +475,7 @@ We collect existing papers on radiology report generation that have been publish
 - choRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation [[paper](https://arxiv.org/pdf/2612.04843)][[code](https://github.com/Glourier/EchoRG)]
 - Beyond Vision–Language Pretraining: Distilling Longitudinal ECGs into Chest X-Ray Models [[paper](https://arxiv.org/pdf/2612.08132)]
 - MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays [[paper](https://arxiv.org/pdf/2612.10040)][[homepage](https://pablomessina.github.io/magfind-cxr-project-page/)]
+- An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision [[paper](https://arxiv.org/pdf/2612.07933)]
 
  
 ---
