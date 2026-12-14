@@ -476,6 +476,8 @@ We collect existing papers on radiology report generation that have been publish
 - Beyond Vision–Language Pretraining: Distilling Longitudinal ECGs into Chest X-Ray Models [[paper](https://arxiv.org/pdf/2612.08132)]
 - MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays [[paper](https://arxiv.org/pdf/2612.10040)][[homepage](https://pablomessina.github.io/magfind-cxr-project-page/)]
 - An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision [[paper](https://arxiv.org/pdf/2612.07933)]
+- Agreement of chest CT report metrics with radiologist-adjudicated errors [[paper](https://arxiv.org/pdf/2612.10377)]
+- Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays [[paper](https://github.com/mk-runner/CheXLoc#-citation)][[code](https://github.com/mk-runner/CheXLoc)]
 
  
 ---
