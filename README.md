@@ -103,6 +103,7 @@ We collect existing papers on radiology report generation that have been publish
 - A robust vision language model for molecular status prediction and radiology report generation in adult-type diffuse gliomas [[paper](https://www.nature.com/articles/s41746-026-02581-x_reference.pdf)]
 - An explainable generative AI system for video-to-report generation in capsule endoscopy [[paper](https://www.nature.com/articles/s41746-026-03079-2_reference.pdf)]
 - Seeing through experts' eyes: a foundational vision-language model trained on radiologists' gaze and reasoning [[paper](https://www.nature.com/articles/s44387-026-00136-9)][[code](https://github.com/KennyLee123/GazeX)]
+- A grounded vision–language framework for lesion localization and report generation in renal ultrasound [[paper](https://www.nature.com/articles/s41746-026-03531-3_reference.pdf)]
 
 **TPAMI'26**
 - Advancing In-Context Learning for Efficient and Stable Medical Report Generation [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11503684)]
@@ -284,6 +285,7 @@ We collect existing papers on radiology report generation that have been publish
 
 **TMM'26**
 - TSMRG: Temporal Semantic Enhancement for Medical Report Generation with Longitudinal Data [[paper](https://ieeexplore.ieee.org/abstract/document/11611758/)]
+- Disease Progression-aware and Visual-Focused Longitudinal Radiology Report Generatio [[paper](https://ieeexplore.ieee.org/abstract/document/11840099)]
 
 **JAMIA'26**
 - The detectability paradox: bilingual medical report generation with open-weight models and the limits of human oversight [[paper](https://academic.oup.com/jamia/advance-article/doi/10.1093/jamia/ocag070/8672665#562448309)][[code](https://github.com/ds4dh/medical_report_generation)]
