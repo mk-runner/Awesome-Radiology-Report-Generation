@@ -153,6 +153,7 @@ We collect existing papers on radiology report generation that have been publish
 - GLINT: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations [[paper](https://arxiv.org/pdf/2606.03180)][[code](https://github.com/deepnoid-ai/GLINT)]
 - Rethinking Contrastive Targets in Radiology Language-Image Pretraining [[paper](https://arxiv.org/abs/2611.24016)][[code](https://github.com/yhygao/CorLIP)]
 - MedVTok: A General-Purpose Medical Visual Tokenizer [[paper](https://arxiv.org/pdf/2610.35842)][[code](https://github.com/Masaaki-75/medvtok)]
+- FinAl: Fine-grained Alignment for Detail-Preserving Medical Vision-Language Pretraining [[paper](https://arxiv.org/pdf/2612.08819)]
 
 
 **ACL'26**
