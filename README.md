@@ -81,6 +81,10 @@ We collect existing papers on radiology report generation that have been publish
 
 ## Papers
 ### 2027
+
+**AAAI'27**
+- RACE: Reliability-Aware Clinical Evidence Collaboration for Longitudinal Radiology Report Generation [[paper](https://arxiv.org/pdf/2612.19564)]
+
 **WACV'27**
 - CPVB-RG: Cross-Prior Visual Bridging for Prior-Aware Chest X-Ray Report Generation [[paper](https://arxiv.org/pdf/2610.28289)][[code](https://github.com/thico0224/CPVB-RG)]
 
@@ -480,7 +484,8 @@ We collect existing papers on radiology report generation that have been publish
 - An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision [[paper](https://arxiv.org/pdf/2612.07933)]
 - Agreement of chest CT report metrics with radiologist-adjudicated errors [[paper](https://arxiv.org/pdf/2612.10377)]
 - Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays [[paper](https://github.com/mk-runner/CheXLoc#-citation)][[code](https://github.com/mk-runner/CheXLoc)]
-
+- Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation [[paper](https://arxiv.org/pdf/2612.21761)][[code](https://github.com/yinghemedical/VLM3D-2025)]
+- Decoupling Perception from Generation for Agentic 3D CT Report Generation [[paper](https://arxiv.org/pdf/2611.29167)]
  
 ---
 
