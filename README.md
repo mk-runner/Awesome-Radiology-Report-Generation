@@ -487,6 +487,7 @@ We collect existing papers on radiology report generation that have been publish
 - Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays [[paper](https://github.com/mk-runner/CheXLoc#-citation)][[code](https://github.com/mk-runner/CheXLoc)]
 - Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation [[paper](https://arxiv.org/pdf/2612.21761)][[code](https://github.com/yinghemedical/VLM3D-2025)]
 - Decoupling Perception from Generation for Agentic 3D CT Report Generation [[paper](https://arxiv.org/pdf/2611.29167)]
+- ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation [[paper](https://arxiv.org/pdf/2612.34226)][[code](https://github.com/yangtaowillv/ARBITER)]
  
 ---
 
