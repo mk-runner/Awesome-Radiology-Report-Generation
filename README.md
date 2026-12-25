@@ -595,6 +595,7 @@ We collect existing papers on radiology report generation that have been publish
 - MediVLM: A Vision Language Model for Radiology Report Generation from Medical Images [[paper](https://aclanthology.org/2025.findings-emnlp.544.pdf)]
 - MedTutor: A Retrieval-Augmented LLM System for Case-Based Medical Education [[paper](https://aclanthology.org/2025.emnlp-demos.24.pdf)]
 - The More, The Better? A Critical Study of Multimodal Context in Radiology Report Summarization [[paper](https://aclanthology.org/2025.findings-emnlp.1040.pdf)]
+- ReEvalMed: Rethinking Medical Report Evaluation by Aligning Metrics with Real-World Clinical Judgment [[paper](https://aclanthology.org/2025.emnlp-main.598.pdf)][[code](https://github.com/ruochenli99/ReEvalMed)]
 
 **COLING'25**
 - KIA: Knowledge-Guided Implicit Vision-Language Alignment for Chest X-Ray Report Generation [[paper](https://aclanthology.org/2025.coling-main.276/)]
@@ -1199,7 +1200,8 @@ ICCV'23
 - A clinically accessible small multimodal radiology model and evaluation metric for chest X-ray findings (**CheXprompt**)[[paper](https://www.nature.com/articles/s41467-025-58344-x)][[code](https://github.com/microsoft/chexprompt)]
 - RadReason: Radiology Report Evaluation Metric with Reasons and Sub-Scores (**RadReason'2508**) [[paper](https://arxiv.org/pdf/2508.15464v1)]
 - CREPE: Rapid Chest X-ray Report Evaluation by Predicting Multi-category Error Counts (**EMNLP'25**) [[paper](https://openreview.net/forum?id=gjFuz5jbiJ)][[code](https://github.com/gihuncho/crepe/tree/main)]
--  CRIMSON: A Clinically-Grounded LLM-Based Metric for Generative Radiology Report Evaluation [[paper](https://arxiv.org/pdf/2603.06467)][[code](https://github.com/rajpurkarlab/CRIMSON)]
+- CRIMSON: A Clinically-Grounded LLM-Based Metric for Generative Radiology Report Evaluation [[paper](https://arxiv.org/pdf/2603.06467)][[code](https://github.com/rajpurkarlab/CRIMSON)]
+- ReEvalMed: Rethinking Medical Report Evaluation by Aligning Metrics with Real-World Clinical Judgment [[paper](https://aclanthology.org/2025.emnlp-main.598.pdf)][[code](https://github.com/ruochenli99/ReEvalMed)]
 
 ## Other Resources
 - Learning to Exploit Temporal Structure for Biomedical Vision–Language Processing (**CVPR'23**) [[paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Bannur_Learning_To_Exploit_Temporal_Structure_for_Biomedical_Vision-Language_Processing_CVPR_2023_paper.pdf)[[code](https://github.com/microsoft/hi-ml/tree/main/hi-ml-multimodal)]
