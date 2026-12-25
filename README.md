@@ -87,6 +87,7 @@ We collect existing papers on radiology report generation that have been publish
 
 **WACV'27**
 - CPVB-RG: Cross-Prior Visual Bridging for Prior-Aware Chest X-Ray Report Generation [[paper](https://arxiv.org/pdf/2610.28289)][[code](https://github.com/thico0224/CPVB-RG)]
+- Does RAG Work Through Q-Former? A Controlled Analysis for Radiology Report Generation [[paper](https://openaccess.thecvf.com/content/WACV2027/papers/Rehman_Does_RAG_Work_Through_Q-Former_A_Controlled_Analysis_for_Radiology_WACV_2027_paper.pdf)][[code](https://github.com/saadur1113/Radiology-report-analysis)]
 
 ---
 
@@ -488,6 +489,7 @@ We collect existing papers on radiology report generation that have been publish
 - Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation [[paper](https://arxiv.org/pdf/2612.21761)][[code](https://github.com/yinghemedical/VLM3D-2025)]
 - Decoupling Perception from Generation for Agentic 3D CT Report Generation [[paper](https://arxiv.org/pdf/2611.29167)]
 - ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation [[paper](https://arxiv.org/pdf/2612.34226)][[code](https://github.com/yangtaowillv/ARBITER)]
+- Grounding Radiology Reports through Test-Time Latent Adaptation [[paper](https://arxiv.org/pdf/2612.33887)]
  
 ---
 
