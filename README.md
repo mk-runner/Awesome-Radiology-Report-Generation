@@ -1206,6 +1206,7 @@ ICCV'23
 - ReEvalMed: Rethinking Medical Report Evaluation by Aligning Metrics with Real-World Clinical Judgment [[paper](https://aclanthology.org/2025.emnlp-main.598.pdf)][[code](https://github.com/ruochenli99/ReEvalMed)]
 
 ## Other Resources
+- **RadAIBench**: Independent multi-modality radiology AI benchmark comparing frontier and open medical models on public de-identified X-ray, CT, MRI, and radiology dictation cohorts, pairing checklist discrimination with full-report clinical error audits [[site](https://radaibench.org/)][[data](https://github.com/markbekhit/radaibench-results)][[hf](https://huggingface.co/datasets/markbekhit/radaibench-results)]
 - Learning to Exploit Temporal Structure for Biomedical Vision–Language Processing (**CVPR'23**) [[paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Bannur_Learning_To_Exploit_Temporal_Structure_for_Biomedical_Vision-Language_Processing_CVPR_2023_paper.pdf)[[code](https://github.com/microsoft/hi-ml/tree/main/hi-ml-multimodal)]
 - Investigating and Mitigating Object Hallucinations in Pretrained Vision-Language (CLIP) Models [[paper](https://arxiv.org/pdf/2410.03176)][[code](https://github.com/Yufang-Liu/clip_hallucination)]
 
