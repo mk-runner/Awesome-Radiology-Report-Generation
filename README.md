@@ -84,6 +84,7 @@ We collect existing papers on radiology report generation that have been publish
 
 **AAAI'27**
 - RACE: Reliability-Aware Clinical Evidence Collaboration for Longitudinal Radiology Report Generation [[paper](https://arxiv.org/pdf/2612.19564)]
+- ReGaze: Reusable Gaze Memory for Hypothesis-Evidence Dual-Query Radiology Report Generation [[paper](https://arxiv.org/abs/2612.43016)]
 
 **WACV'27**
 - CPVB-RG: Cross-Prior Visual Bridging for Prior-Aware Chest X-Ray Report Generation [[paper](https://arxiv.org/pdf/2610.28289)][[code](https://github.com/thico0224/CPVB-RG)]
